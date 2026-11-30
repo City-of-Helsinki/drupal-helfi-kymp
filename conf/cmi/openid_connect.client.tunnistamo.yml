@@ -13,6 +13,11 @@ settings:
   provider_slug: ''
   iss_allowed_domains: ''
   prompt: {  }
+  verify_id_token: warn
+  issuer: ''
+  jwks_uri: ''
+  id_token_signing_algorithms:
+    - RS256
   environment_url: ''
   client_scopes: 'openid,email'
   client_roles: {  }
