@@ -16,9 +16,9 @@ use Drupal\Core\Utility\Error;
 use Drupal\helfi_api_base\Environment\ActiveServiceTrait;
 use Drupal\helfi_api_base\Environment\EnvironmentResolverInterface;
 use Drupal\helfi_api_base\ServiceMap\ResidentParkingZoneServiceInterface;
+use Drupal\helfi_api_base\ServiceMap\ServiceMapException;
 use Drupal\helfi_api_base\ServiceMap\ServiceMapInterface;
 use Drupal\helfi_hakuvahti\DrupalSettings;
-use GuzzleHttp\Exception\GuzzleException;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
@@ -120,7 +120,7 @@ final class VehicleRemovalBlock extends BlockBase implements ContainerFactoryPlu
       $postalCodes = $this->serviceMap->getPostalCodes();
       $parkingZones = $this->parkingZoneService->getParkingZoneNames();
     }
-    catch (GuzzleException $e) {
+    catch (ServiceMapException $e) {
       Error::logException($this->logger, $e);
       return NULL;
     }

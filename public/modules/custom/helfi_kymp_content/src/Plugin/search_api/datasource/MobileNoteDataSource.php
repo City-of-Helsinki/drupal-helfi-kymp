@@ -7,6 +7,7 @@ namespace Drupal\helfi_kymp_content\Plugin\search_api\datasource;
 use Drupal\Core\Language\LanguageInterface;
 use Drupal\Core\TypedData\ComplexDataInterface;
 use Drupal\Core\Utility\Error;
+use Drupal\helfi_api_base\ServiceMap\ServiceMapException;
 use Drupal\helfi_kymp_content\MobileNoteDataService;
 use Drupal\helfi_kymp_content\Paikkatieto\Exception;
 use Drupal\helfi_kymp_content\Plugin\DataType\MobileNoteData;
@@ -132,7 +133,7 @@ final class MobileNoteDataSource extends DatasourcePluginBase implements Datasou
       try {
         $this->dataService->fetchParkingZoneData($item);
       }
-      catch (\InvalidArgumentException | Exception $e) {
+      catch (\InvalidArgumentException | ServiceMapException $e) {
         Error::logException($this->logger, $e);
         unset($items[$id]);
       }
