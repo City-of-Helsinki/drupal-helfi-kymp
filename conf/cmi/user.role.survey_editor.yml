@@ -6,6 +6,7 @@ dependencies:
     - node.type.survey
   module:
     - content_translation
+    - helfi_api_base
     - node
     - publication_date
     - tfa
@@ -24,6 +25,7 @@ permissions:
   - 'edit any survey content'
   - 'edit own survey content'
   - 'revert survey revisions'
+  - 'send sentry feedback'
   - 'set survey published on date'
   - 'setup own tfa'
   - 'translate survey node'
