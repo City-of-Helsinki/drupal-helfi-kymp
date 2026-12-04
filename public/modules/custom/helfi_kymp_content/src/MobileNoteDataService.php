@@ -134,6 +134,9 @@ class MobileNoteDataService implements LoggerAwareInterface {
    *
    * @param \Drupal\helfi_kymp_content\Plugin\DataType\MobileNoteData $item
    *   The item that is indexed to elasticsearch.
+   *
+   * @throws \Drupal\helfi_api_base\ServiceMap\ServiceMapException
+   * @throws \InvalidArgumentException
    */
   public function fetchParkingZoneData(MobileNoteData $item): void {
     $geo = $item->get('geometry')->getValue();
