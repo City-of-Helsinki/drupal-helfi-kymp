@@ -79,7 +79,16 @@ notifications about new signs.
 - **React:** hdbt/vehicle-removal-search
 
 MobileNote data is not stored in the Drupal database. `MobileNoteDataService` fetches features from the WFS API and
-the `mobilenote_data_source` search_api datasource exposes the items to the `mobilenote_data` index.
+the `mobilenote_data_source` search_api datasource exposes the items to the `mobilenote_data` index. To use the WFS API you need
+login information that can be obtained from keyvault (https://portal.azure.com) or from a testing server pod writing `env | grep -i WFS_ && env | grep -i paikkatietohaku`. Then you need to assign them to the following variables on your local.settings.php file:
+```
+$config['helfi_kymp_content.settings']['wfs_url'] = [URL]
+$config['helfi_kymp_content.settings']['wfs_username'] = [USERNAME]
+$config['helfi_kymp_content.settings']['wfs_password'] = [PASSWORD]
+$config['helfi_kymp_content.settings']['address_api_key'] = [KEY]
+```
+
+Indexing the MobileNote data is very slow so it is recommended to index only some of the data if needed for testing and the index is empty.
 
 The index keeps signs for 12 months after they have ended, for features that use past signs. The search (the React
 app and `/api/v1/mobilenote`) shows only signs whose `valid_to` is at most a day ago. New Hakuvahti subscriptions save
