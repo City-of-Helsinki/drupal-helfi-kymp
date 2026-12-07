@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.page.field_content
     - field.field.node.page.field_has_hero
     - field.field.node.page.field_hero
+    - field.field.node.page.field_hide_updated_date
     - field.field.node.page.field_lead_in
     - field.field.node.page.field_liftup_image
     - field.field.node.page.field_lower_content
@@ -15,7 +16,7 @@ dependencies:
   module:
     - user
 _core:
-  default_config_hash: d7O0UTLP0tTDzRhYrRWOV1as_sTcVl9JMmCsUgcxZjc
+  default_config_hash: UlX1J6ACWxOJ0Mv-BveCadIG9ik481De-uZaHj5a6WE
 id: node.page.teaser
 targetEntityType: node
 bundle: page
@@ -36,6 +37,7 @@ hidden:
   field_content: true
   field_has_hero: true
   field_hero: true
+  field_hide_updated_date: true
   field_lead_in: true
   field_lower_content: true
   field_metatags: true
