@@ -8,7 +8,7 @@ dependencies:
     - helfi_react_search
     - helfi_recommendations
 _core:
-  default_config_hash: XtEPL6k0AB-Zu9_MbNosbqB7L7hiPNydCxQ0Wba2Wvc
+  default_config_hash: x3mBB19dCEuRKUUTYO4zY2IJIIH6R2Si94lRh2_XvOQ
 id: suggestions
 name: Suggestions
 description: ''
@@ -138,8 +138,9 @@ processor_settings:
   scored_reference_parent: {  }
   suggested_topics_parent_status: {  }
 tracker_settings:
-  default:
+  parallel:
     indexing_order: fifo
+    claim_timeout: 60
 options:
   cron_limit: 50
   delete_on_fail: true

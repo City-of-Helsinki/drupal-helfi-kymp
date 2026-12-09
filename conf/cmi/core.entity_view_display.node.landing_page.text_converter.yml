@@ -7,11 +7,13 @@ dependencies:
     - field.field.node.landing_page.field_content
     - field.field.node.landing_page.field_has_hero
     - field.field.node.landing_page.field_hero
+    - field.field.node.landing_page.field_hide_updated_date
     - field.field.node.landing_page.field_liftup_image
     - field.field.node.landing_page.field_metatags
     - node.type.landing_page
   module:
     - entity_reference_revisions
+    - user
 id: node.landing_page.text_converter
 targetEntityType: node
 bundle: landing_page
@@ -31,6 +33,7 @@ hidden:
   changed_at: true
   field_has_hero: true
   field_hero: true
+  field_hide_updated_date: true
   field_liftup_image: true
   field_metatags: true
   langcode: true
