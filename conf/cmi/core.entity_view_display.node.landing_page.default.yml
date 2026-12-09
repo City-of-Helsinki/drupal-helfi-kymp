@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.landing_page.field_content
     - field.field.node.landing_page.field_has_hero
     - field.field.node.landing_page.field_hero
+    - field.field.node.landing_page.field_hide_updated_date
     - field.field.node.landing_page.field_liftup_image
     - field.field.node.landing_page.field_metatags
     - node.type.landing_page
@@ -14,7 +15,7 @@ dependencies:
     - metatag
     - user
 _core:
-  default_config_hash: '-3nrGpFj2UjEtxeOaUkHAayjdX0IK1zP1joIg9Da5lg'
+  default_config_hash: YCygP5euoHmMNPp5rIW4wAfCFkyJ1uJ3p6GfcuEqsQk
 id: node.landing_page.default
 targetEntityType: node
 bundle: landing_page
@@ -46,6 +47,7 @@ hidden:
   changed_at: true
   field_has_hero: true
   field_hero: true
+  field_hide_updated_date: true
   field_liftup_image: true
   langcode: true
   published_at: true

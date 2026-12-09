@@ -7,6 +7,7 @@ namespace Drupal\helfi_kymp_content\Plugin\search_api\datasource;
 use Drupal\Core\Language\LanguageInterface;
 use Drupal\Core\TypedData\ComplexDataInterface;
 use Drupal\Core\Utility\Error;
+use Drupal\helfi_api_base\ServiceMap\ServiceMapException;
 use Drupal\helfi_kymp_content\MobileNoteDataService;
 use Drupal\helfi_kymp_content\Paikkatieto\Exception;
 use Drupal\helfi_kymp_content\Plugin\DataType\MobileNoteData;
@@ -14,6 +15,7 @@ use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\search_api\Attribute\SearchApiDatasource;
 use Drupal\search_api\Datasource\DatasourceInterface;
 use Drupal\search_api\Datasource\DatasourcePluginBase;
+use Drupal\search_api\SearchApiException;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
@@ -90,6 +92,9 @@ final class MobileNoteDataSource extends DatasourcePluginBase implements Datasou
 
   /**
    * {@inheritdoc}
+   *
+   * @throws \Drupal\search_api\SearchApiException
+   *   When the API request fails.
    */
   public function loadMultiple(array $ids): array {
     if (empty($ids)) {
@@ -98,6 +103,14 @@ final class MobileNoteDataSource extends DatasourcePluginBase implements Datasou
 
     // Fetch raw data (fast).
     $all = $this->dataService->getMobileNoteData();
+
+    // The API request failed. Index::loadItemsMultiple() catches this and
+    // keeps the items tracked for a retry. Returning nothing would make
+    // search_api delete every requested item (delete_on_fail).
+    if (!$all) {
+      throw new SearchApiException('MobileNote: Failed to fetch items from the API.');
+    }
+
     $items = [];
 
     foreach ($ids as $id) {
@@ -120,7 +133,7 @@ final class MobileNoteDataSource extends DatasourcePluginBase implements Datasou
       try {
         $this->dataService->fetchParkingZoneData($item);
       }
-      catch (\InvalidArgumentException | Exception $e) {
+      catch (\InvalidArgumentException | ServiceMapException $e) {
         Error::logException($this->logger, $e);
         unset($items[$id]);
       }

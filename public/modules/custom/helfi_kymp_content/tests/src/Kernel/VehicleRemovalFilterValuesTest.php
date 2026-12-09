@@ -5,11 +5,10 @@ declare(strict_types=1);
 namespace Drupal\Tests\helfi_kymp_content\Kernel;
 
 use Drupal\helfi_api_base\ServiceMap\ResidentParkingZoneServiceInterface;
+use Drupal\helfi_api_base\ServiceMap\ServiceMapException;
 use Drupal\helfi_api_base\ServiceMap\ServiceMapInterface;
 use Drupal\helfi_kymp_content\VehicleRemovalFilterValues;
-use Drupal\KernelTests\KernelTestBase;
-use GuzzleHttp\Exception\RequestException;
-use GuzzleHttp\Psr7\Request;
+use Drupal\Tests\helfi_api_base\Kernel\KernelTestBase;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
@@ -27,11 +26,9 @@ class VehicleRemovalFilterValuesTest extends KernelTestBase {
    * {@inheritdoc}
    */
   protected static $modules = [
-    'helfi_api_base',
     'helfi_kymp_content',
     'search_api',
     'user',
-    'diff',
   ];
 
   /**
@@ -114,7 +111,7 @@ class VehicleRemovalFilterValuesTest extends KernelTestBase {
       ->method('getParkingZoneNames')
       ->willReturnCallback(static function () use (&$calls): array {
         if ($calls++ === 0) {
-          throw new RequestException('Service unavailable', new Request('GET', 'https://example.com'));
+          throw new ServiceMapException('Service unavailable');
         }
         return ['Kamppi'];
       });

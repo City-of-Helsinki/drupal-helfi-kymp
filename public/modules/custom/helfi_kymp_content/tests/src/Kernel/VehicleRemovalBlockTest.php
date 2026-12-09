@@ -8,14 +8,13 @@ use Drupal\helfi_api_base\Environment\EnvironmentEnum;
 use Drupal\helfi_api_base\Environment\EnvironmentResolverInterface;
 use Drupal\helfi_api_base\Environment\Project;
 use Drupal\helfi_api_base\ServiceMap\ResidentParkingZoneServiceInterface;
+use Drupal\helfi_api_base\ServiceMap\ServiceMapException;
 use Drupal\helfi_api_base\ServiceMap\ServiceMapInterface;
 use Drupal\helfi_hakuvahti\DrupalSettings;
 use Drupal\helfi_kymp_content\Plugin\Block\VehicleRemovalBlock;
 use Drupal\helfi_kymp_content\VehicleRemovalFilterValues;
-use Drupal\KernelTests\KernelTestBase;
+use Drupal\Tests\helfi_api_base\Kernel\KernelTestBase;
 use Drupal\Tests\helfi_api_base\Traits\EnvironmentResolverTrait;
-use GuzzleHttp\Exception\RequestException;
-use GuzzleHttp\Psr7\Request;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
@@ -32,14 +31,12 @@ class VehicleRemovalBlockTest extends KernelTestBase {
    * {@inheritdoc}
    */
   protected static $modules = [
-    'helfi_api_base',
     'helfi_react_search',
     'helfi_kymp_content',
     'helfi_hakuvahti',
     'search_api',
     'system',
     'user',
-    'diff',
   ];
 
   /**
@@ -149,7 +146,7 @@ class VehicleRemovalBlockTest extends KernelTestBase {
    */
   public function testFilterValuesFailure(): void {
     $build = $this->createBlock(
-      new RequestException('Service unavailable', new Request('GET', 'https://example.com')),
+      new ServiceMapException('Service unavailable'),
     )->build();
 
     $settings = $build['#attached']['drupalSettings']['helfi_react_search'];
@@ -182,7 +179,7 @@ class VehicleRemovalBlockTest extends KernelTestBase {
   public function testParkingZonesFailure(): void {
     $build = $this->createBlock(
       ['00100'],
-      new RequestException('Service unavailable', new Request('GET', 'https://example.com')),
+      new ServiceMapException('Service unavailable'),
     )->build();
 
     $settings = $build['#attached']['drupalSettings']['helfi_react_search'];

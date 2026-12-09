@@ -8,8 +8,8 @@ use Drupal\Component\Datetime\TimeInterface;
 use Drupal\Core\Cache\CacheBackendInterface;
 use Drupal\Core\Utility\Error;
 use Drupal\helfi_api_base\ServiceMap\ResidentParkingZoneServiceInterface;
+use Drupal\helfi_api_base\ServiceMap\ServiceMapException;
 use Drupal\helfi_api_base\ServiceMap\ServiceMapInterface;
-use GuzzleHttp\Exception\GuzzleException;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
@@ -67,7 +67,7 @@ class VehicleRemovalFilterValues {
     try {
       $values = array_values(array_unique($fetch()));
     }
-    catch (GuzzleException $e) {
+    catch (ServiceMapException $e) {
       Error::logException($this->logger, $e);
       return NULL;
     }

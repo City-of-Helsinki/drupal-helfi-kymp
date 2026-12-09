@@ -9,7 +9,7 @@ dependencies:
     - helfi_recommendations
     - helfi_tpr
 _core:
-  default_config_hash: b_qbpzW7Rct0Togndhtg2U58rJHKbGvIV5zReH1xJYE
+  default_config_hash: 1VfD1e7YH6PpcOMO9CV8djJRm-iYOxbQCD1-fpY_7_4
 id: hyte
 name: Hyte
 description: ''
@@ -35,6 +35,12 @@ field_settings:
     dependencies:
       module:
         - helfi_tpr
+  instance:
+    label: Instance
+    property_path: custom_value
+    type: string
+    configuration:
+      value: '[site:helfi-current-instance]'
   name:
     label: Name
     datasource_id: 'entity:tpr_service'
@@ -110,8 +116,9 @@ processor_settings:
   scored_reference_parent: {  }
   units_for_service: {  }
 tracker_settings:
-  default:
+  parallel:
     indexing_order: fifo
+    claim_timeout: 60
 options:
   cron_limit: 50
   delete_on_fail: true
