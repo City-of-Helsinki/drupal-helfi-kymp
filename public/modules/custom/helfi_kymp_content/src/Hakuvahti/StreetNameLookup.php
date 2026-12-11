@@ -7,6 +7,7 @@ namespace Drupal\helfi_kymp_content\Hakuvahti;
 use Drupal\Component\Plugin\Exception\PluginException;
 use Drupal\Core\Entity\EntityTypeManagerInterface;
 use Drupal\Core\Utility\Error;
+use Drupal\helfi_hakuvahti\HakuvahtiUnavailableException;
 use Drupal\search_api\IndexInterface;
 use Drupal\search_api\Query\QueryInterface;
 use Drupal\search_api\SearchApiException;
@@ -75,7 +76,12 @@ class StreetNameLookup {
         $known[explode(':', $rawId, 2)[1] ?? ''] = TRUE;
       }
     }
-    catch (SearchApiException | PluginException $e) {
+    catch (SearchApiException $e) {
+      Error::logException($this->logger, $e);
+      // The search backend did not answer.
+      throw new HakuvahtiUnavailableException('Street names could not be checked.', previous: $e);
+    }
+    catch (PluginException $e) {
       Error::logException($this->logger, $e);
       throw new \InvalidArgumentException('Street names could not be checked.', previous: $e);
     }
