@@ -3570,27 +3570,27 @@
         },
         {
             "name": "drupal/encrypt",
-            "version": "3.3.0",
+            "version": "3.4.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/encrypt.git",
-                "reference": "8.x-3.3"
+                "reference": "8.x-3.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/encrypt-8.x-3.3.zip",
-                "reference": "8.x-3.3",
-                "shasum": "2c780b4da61bd3bcccafbd098a777c1fed75432e"
+                "url": "https://ftp.drupal.org/files/projects/encrypt-8.x-3.4.zip",
+                "reference": "8.x-3.4",
+                "shasum": "44e11241c339448ff7043f94874f39cdef022bc0"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/key": "^1"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-3.3",
-                    "datestamp": "1784634622",
+                    "version": "8.x-3.4",
+                    "datestamp": "1796972269",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3598,7 +3598,7 @@
                 },
                 "drush": {
                     "services": {
-                        "drush.services.yml": "^10 || ^11"
+                        "drush.services.yml": "^10 || ^11 || ^12 || ^13 || ^14"
                     }
                 }
             },
@@ -3645,7 +3645,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/encrypt"
             },
-            "published-time": "2026-07-21T11:50:02+00:00"
+            "published-time": "2026-12-11T06:57:08+00:00"
         },
         {
             "name": "drupal/entity",
@@ -4927,16 +4927,16 @@
         },
         {
             "name": "drupal/helfi_platform_config",
-            "version": "5.7.0",
+            "version": "5.7.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config.git",
-                "reference": "0f0c97a2dcfbab5058e8251ae6e8667d71eb3fcd"
+                "reference": "737bbb20fecaebd6ae9f4fec688b4e28c84fbb87"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/0f0c97a2dcfbab5058e8251ae6e8667d71eb3fcd",
-                "reference": "0f0c97a2dcfbab5058e8251ae6e8667d71eb3fcd",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/737bbb20fecaebd6ae9f4fec688b4e28c84fbb87",
+                "reference": "737bbb20fecaebd6ae9f4fec688b4e28c84fbb87",
                 "shasum": ""
             },
             "require": {
@@ -5073,11 +5073,11 @@
             ],
             "description": "HELfi platform config",
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.0",
+                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.1",
                 "issues": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/issues"
             },
-            "time": "2026-12-11T07:08:16+00:00",
-            "published-time": "2026-12-11T07:18:37+00:00"
+            "time": "2026-12-14T07:01:10+00:00",
+            "published-time": "2026-12-14T07:16:47+00:00"
         },
         {
             "name": "drupal/helfi_proxy",
