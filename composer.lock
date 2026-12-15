@@ -2854,26 +2854,26 @@
         },
         {
             "name": "drupal/crop",
-            "version": "2.6.0",
+            "version": "2.7.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/crop.git",
-                "reference": "8.x-2.6"
+                "reference": "8.x-2.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/crop-8.x-2.6.zip",
-                "reference": "8.x-2.6",
-                "shasum": "767827cc8f88e1dd5c4aa47aa0ae2f3148b96aaf"
+                "url": "https://ftp.drupal.org/files/projects/crop-8.x-2.7.zip",
+                "reference": "8.x-2.7",
+                "shasum": "d5bc3a565659b0488ae673eb6b360be351a32654"
             },
             "require": {
-                "drupal/core": "^9.3 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-2.6",
-                    "datestamp": "1773071544",
+                    "version": "8.x-2.7",
+                    "datestamp": "1797014342",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2912,7 +2912,7 @@
                 "source": "https://git.drupalcode.org/project/crop",
                 "issues": "https://www.drupal.org/project/issues/crop"
             },
-            "published-time": "2026-03-09T15:52:02+00:00"
+            "published-time": "2026-12-11T18:38:42+00:00"
         },
         {
             "name": "drupal/csp",
@@ -3310,31 +3310,30 @@
         },
         {
             "name": "drupal/easy_breadcrumb",
-            "version": "2.0.11",
+            "version": "2.0.13",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_breadcrumb.git",
-                "reference": "2.0.11"
+                "reference": "2.0.13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/easy_breadcrumb-2.0.11.zip",
-                "reference": "2.0.11",
-                "shasum": "02ff0687f1d6d94238d3e47fdb6cb240fecf2626"
+                "url": "https://ftp.drupal.org/files/projects/easy_breadcrumb-2.0.13.zip",
+                "reference": "2.0.13",
+                "shasum": "4ffdc31c72e263dd6d43bc205decc07a13e17d12"
             },
             "require": {
-                "drupal/core": "^9.2 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "require-dev": {
-                "drupal/cva": "^1",
                 "drupal/mercury": "^1.0.5",
-                "drush/drush": "^13"
+                "drush/drush": "^13 || ^14"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.11",
-                    "datestamp": "1791390966",
+                    "version": "2.0.13",
+                    "datestamp": "1797024872",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3411,7 +3410,7 @@
                 "source": "https://git.drupalcode.org/project/easy_breadcrumb",
                 "issues": "https://www.drupal.org/project/issues/easy_breadcrumb"
             },
-            "published-time": "2026-10-06T17:56:45+00:00"
+            "published-time": "2026-12-11T21:34:10+00:00"
         },
         {
             "name": "drupal/editoria11y",
@@ -4541,16 +4540,16 @@
         },
         {
             "name": "drupal/hdbt",
-            "version": "6.23.13",
+            "version": "6.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-hdbt.git",
-                "reference": "ba6cb9f45fb9b1adc19c89b5d35209283d4e8ae1"
+                "reference": "abed4c220c6c5bd5c3fb862fefe9d7b9252d3007"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/ba6cb9f45fb9b1adc19c89b5d35209283d4e8ae1",
-                "reference": "ba6cb9f45fb9b1adc19c89b5d35209283d4e8ae1",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/abed4c220c6c5bd5c3fb862fefe9d7b9252d3007",
+                "reference": "abed4c220c6c5bd5c3fb862fefe9d7b9252d3007",
                 "shasum": ""
             },
             "require": {
@@ -4569,24 +4568,24 @@
                 "Drupal"
             ],
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.23.13",
+                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.24.0",
                 "issues": "https://github.com/City-of-Helsinki/drupal-hdbt/issues"
             },
-            "time": "2026-12-14T14:25:23+00:00",
-            "published-time": "2026-12-14T14:26:07+00:00"
+            "time": "2026-12-15T06:41:36+00:00",
+            "published-time": "2026-12-15T06:44:08+00:00"
         },
         {
             "name": "drupal/hdbt_admin",
-            "version": "3.8.1",
+            "version": "3.8.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-hdbt-admin.git",
-                "reference": "122a38d000033490ae5bd6253e13cd2a395fd087"
+                "reference": "68a230ad3f0b198e37702c227bfc29cd8f98019b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt-admin/zipball/122a38d000033490ae5bd6253e13cd2a395fd087",
-                "reference": "122a38d000033490ae5bd6253e13cd2a395fd087",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt-admin/zipball/68a230ad3f0b198e37702c227bfc29cd8f98019b",
+                "reference": "68a230ad3f0b198e37702c227bfc29cd8f98019b",
                 "shasum": ""
             },
             "require": {
@@ -4606,11 +4605,11 @@
                 "Drupal"
             ],
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-hdbt-admin/tree/3.8.1",
+                "source": "https://github.com/City-of-Helsinki/drupal-hdbt-admin/tree/3.8.2",
                 "issues": "https://github.com/City-of-Helsinki/drupal-hdbt-admin/issues"
             },
-            "time": "2026-12-14T16:03:53+00:00",
-            "published-time": "2026-12-14T16:04:50+00:00"
+            "time": "2026-12-15T06:38:03+00:00",
+            "published-time": "2026-12-15T06:38:34+00:00"
         },
         {
             "name": "drupal/health_check",
@@ -4922,16 +4921,16 @@
         },
         {
             "name": "drupal/helfi_platform_config",
-            "version": "5.7.2",
+            "version": "5.7.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config.git",
-                "reference": "fb48930b1716f5b9384defeb0d3df20e05b8d0b6"
+                "reference": "5ffb60ba6d53242e6e3d10df12539ec484934458"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/fb48930b1716f5b9384defeb0d3df20e05b8d0b6",
-                "reference": "fb48930b1716f5b9384defeb0d3df20e05b8d0b6",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/5ffb60ba6d53242e6e3d10df12539ec484934458",
+                "reference": "5ffb60ba6d53242e6e3d10df12539ec484934458",
                 "shasum": ""
             },
             "require": {
@@ -5068,11 +5067,11 @@
             ],
             "description": "HELfi platform config",
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.2",
+                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.3",
                 "issues": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/issues"
             },
-            "time": "2026-12-14T13:06:39+00:00",
-            "published-time": "2026-12-14T13:07:17+00:00"
+            "time": "2026-12-15T06:32:55+00:00",
+            "published-time": "2026-12-15T06:34:48+00:00"
         },
         {
             "name": "drupal/helfi_proxy",
@@ -7631,6 +7630,10 @@
             ],
             "description": "Provides stage_file_proxy module.",
             "homepage": "https://www.drupal.org/project/stage_file_proxy",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/stage_file_proxy"
             },
