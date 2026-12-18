@@ -23,6 +23,7 @@ dependencies:
     - external_entities
     - file
     - filter
+    - helfi_ai
     - helfi_api_base
     - helfi_tpr
     - helfi_users
@@ -64,6 +65,7 @@ permissions:
   - 'change own username'
   - 'clone landing_page content'
   - 'clone page content'
+  - 'clone project content'
   - 'create announcement content'
   - 'create district content'
   - 'create file media'
@@ -149,6 +151,8 @@ permissions:
   - 'update own tpr_service'
   - 'update own tpr_unit'
   - 'use favorites'
+  - 'use helfi ai summary'
+  - 'use helfi ai title suggestion'
   - 'use siteimprove'
   - 'use siteimprove prepublish'
   - 'use text format full_html'

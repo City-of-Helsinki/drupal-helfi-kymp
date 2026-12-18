@@ -8,12 +8,14 @@ dependencies:
     - paragraphs.paragraphs_type.banner
     - paragraphs.paragraphs_type.chart
     - paragraphs.paragraphs_type.columns
+    - paragraphs.paragraphs_type.contact_search
     - paragraphs.paragraphs_type.content_cards
     - paragraphs.paragraphs_type.curated_event_list
     - paragraphs.paragraphs_type.district_and_project_search
     - paragraphs.paragraphs_type.event_list
     - paragraphs.paragraphs_type.from_library
     - paragraphs.paragraphs_type.hearings
+    - paragraphs.paragraphs_type.helsinki_near_you
     - paragraphs.paragraphs_type.image_gallery
     - paragraphs.paragraphs_type.liftup_with_image
     - paragraphs.paragraphs_type.list_of_links
@@ -65,8 +67,10 @@ settings:
       news_list: news_list
       image_gallery: image_gallery
       number_highlights: number_highlights
+      contact_search: contact_search
       curated_event_list: curated_event_list
       hearings: hearings
+      helsinki_near_you: helsinki_near_you
       service_list: service_list
       service_list_search: service_list_search
       unit_search: unit_search
@@ -81,6 +85,9 @@ settings:
         enabled: true
       columns:
         weight: 6
+        enabled: true
+      contact_search:
+        weight: 17
         enabled: true
       content_cards:
         weight: 1
@@ -99,6 +106,9 @@ settings:
         enabled: true
       hearings:
         weight: 14
+        enabled: true
+      helsinki_near_you:
+        weight: 18
         enabled: true
       image_gallery:
         weight: 15
