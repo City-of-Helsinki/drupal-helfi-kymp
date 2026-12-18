@@ -14,6 +14,7 @@ dependencies:
     - paragraphs.paragraphs_type.event_list
     - paragraphs.paragraphs_type.from_library
     - paragraphs.paragraphs_type.hearings
+    - paragraphs.paragraphs_type.helsinki_near_you
     - paragraphs.paragraphs_type.image
     - paragraphs.paragraphs_type.image_gallery
     - paragraphs.paragraphs_type.journey_planner
@@ -68,6 +69,7 @@ settings:
       news_list: news_list
       image_gallery: image_gallery
       number_highlights: number_highlights
+      helsinki_near_you: helsinki_near_you
       service_list_search: service_list_search
       unit_search: unit_search
       unit_contact_card: unit_contact_card
@@ -98,6 +100,9 @@ settings:
         weight: 8
         enabled: true
       hearings:
+        weight: 18
+        enabled: true
+      helsinki_near_you:
         weight: 18
         enabled: true
       image:
