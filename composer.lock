@@ -4310,7 +4310,7 @@
             "description": "For a better Admin and Content Editor Experience.",
             "homepage": "https://www.drupal.org/project/gin",
             "keywords": [
-                "Actively maintained"
+                "Minimally maintained"
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/gin",
@@ -4395,16 +4395,16 @@
         },
         {
             "name": "drupal/hdbt",
-            "version": "6.24.8",
+            "version": "6.24.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-hdbt.git",
-                "reference": "b9ef94989d9cfad37b5d6cc19b6f07c10895ce24"
+                "reference": "d8f76b74c7756d65d7550b3976e20d8a9ae7f2ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/b9ef94989d9cfad37b5d6cc19b6f07c10895ce24",
-                "reference": "b9ef94989d9cfad37b5d6cc19b6f07c10895ce24",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/d8f76b74c7756d65d7550b3976e20d8a9ae7f2ff",
+                "reference": "d8f76b74c7756d65d7550b3976e20d8a9ae7f2ff",
                 "shasum": ""
             },
             "require": {
@@ -4423,11 +4423,11 @@
                 "Drupal"
             ],
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.24.8",
+                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.24.9",
                 "issues": "https://github.com/City-of-Helsinki/drupal-hdbt/issues"
             },
-            "time": "2026-12-18T13:03:41+00:00",
-            "published-time": "2026-12-18T13:04:28+00:00"
+            "time": "2026-12-22T19:00:49+00:00",
+            "published-time": "2026-12-22T19:02:01+00:00"
         },
         {
             "name": "drupal/hdbt_admin",
@@ -4776,16 +4776,16 @@
         },
         {
             "name": "drupal/helfi_platform_config",
-            "version": "5.7.9",
+            "version": "5.7.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config.git",
-                "reference": "f4115b2082069e148cb963641e6bfb5e1a0618fb"
+                "reference": "21373f9ba1f7f8c04d96bb62e6b479e4c5da88a6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/f4115b2082069e148cb963641e6bfb5e1a0618fb",
-                "reference": "f4115b2082069e148cb963641e6bfb5e1a0618fb",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/21373f9ba1f7f8c04d96bb62e6b479e4c5da88a6",
+                "reference": "21373f9ba1f7f8c04d96bb62e6b479e4c5da88a6",
                 "shasum": ""
             },
             "require": {
@@ -4922,11 +4922,11 @@
             ],
             "description": "HELfi platform config",
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.9",
+                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.11",
                 "issues": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/issues"
             },
-            "time": "2026-12-21T06:41:12+00:00",
-            "published-time": "2026-12-21T06:42:42+00:00"
+            "time": "2026-12-22T13:51:32+00:00",
+            "published-time": "2026-12-22T13:52:38+00:00"
         },
         {
             "name": "drupal/helfi_proxy",
@@ -5582,26 +5582,31 @@
         },
         {
             "name": "drupal/linkit",
-            "version": "7.0.19",
+            "version": "7.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/linkit.git",
-                "reference": "7.0.19"
+                "reference": "7.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/linkit-7.0.19.zip",
-                "reference": "7.0.19",
-                "shasum": "9fe84b73562a8d25f2a2f70bd75cbf9c848c9e4f"
+                "url": "https://ftp.drupal.org/files/projects/linkit-7.1.0.zip",
+                "reference": "7.1.0",
+                "shasum": "d83c56d11c327378d8eafc784698c864a24ddce9"
             },
             "require": {
-                "drupal/core": "^10.2 || ^11 || ^12"
+                "drupal/core": "^10.2 || ^11 || ^12",
+                "symfony/css-selector": "^6.4 || ^7 || ^8"
+            },
+            "require-dev": {
+                "drupal/pathologic": "^2.0",
+                "drupal/redirect": "^1.10"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "7.0.19",
-                    "datestamp": "1795209476",
+                    "version": "7.1.0",
+                    "datestamp": "1797631833",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5646,7 +5651,7 @@
                 "source": "http://cgit.drupalcode.org/linkit",
                 "issues": "http://drupal.org/project/linkit"
             },
-            "published-time": "2026-11-20T21:17:35+00:00"
+            "published-time": "2026-12-18T22:10:11+00:00"
         },
         {
             "name": "drupal/media_entity_file_replace",
@@ -11994,16 +11999,16 @@
         },
         {
             "name": "phrity/websocket",
-            "version": "3.8.1",
+            "version": "3.8.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sirn-se/websocket-php.git",
-                "reference": "674caab6f35bfc476a75ec0748adca3fd6a2282a"
+                "reference": "14eb797645d44464699e7e31bcf6bc3d92136348"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sirn-se/websocket-php/zipball/674caab6f35bfc476a75ec0748adca3fd6a2282a",
-                "reference": "674caab6f35bfc476a75ec0748adca3fd6a2282a",
+                "url": "https://api.github.com/repos/sirn-se/websocket-php/zipball/14eb797645d44464699e7e31bcf6bc3d92136348",
+                "reference": "14eb797645d44464699e7e31bcf6bc3d92136348",
                 "shasum": ""
             },
             "require": {
@@ -12014,7 +12019,8 @@
                 "phrity/net-uri": "^2.1",
                 "psr/http-factory": "^1.0",
                 "psr/http-message": "^1.1 || ^2.0",
-                "psr/log": "^1.0 || ^2.0 || ^3.0"
+                "psr/log": "^1.0 || ^2.0 || ^3.0",
+                "symfony/polyfill-php82": "^1.0"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.0",
@@ -12054,10 +12060,10 @@
             ],
             "support": {
                 "issues": "https://github.com/sirn-se/websocket-php/issues",
-                "source": "https://github.com/sirn-se/websocket-php/tree/3.8.1"
+                "source": "https://github.com/sirn-se/websocket-php/tree/3.8.2"
             },
-            "time": "2026-08-15T14:09:44+00:00",
-            "published-time": "2026-08-16T13:41:09+00:00"
+            "time": "2026-12-18T19:15:44+00:00",
+            "published-time": "2026-12-18T19:17:10+00:00"
         },
         {
             "name": "proj4php/proj4php",
@@ -13274,6 +13280,76 @@
             ],
             "time": "2026-12-15T12:39:00+00:00",
             "published-time": "2026-12-16T08:29:45+00:00"
+        },
+        {
+            "name": "symfony/css-selector",
+            "version": "v7.4.26",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/css-selector.git",
+                "reference": "f96c0c3d1624d7217a837b8b1abf5d830f387c15"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/css-selector/zipball/f96c0c3d1624d7217a837b8b1abf5d830f387c15",
+                "reference": "f96c0c3d1624d7217a837b8b1abf5d830f387c15",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\CssSelector\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Jean-François Simon",
+                    "email": "jeanfrancois.simon@sensiolabs.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Converts CSS selectors to XPath expressions",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/css-selector/tree/v7.4.26"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-12-10T09:34:25+00:00",
+            "published-time": "2026-12-10T12:09:44+00:00"
         },
         {
             "name": "symfony/dependency-injection",
@@ -15111,6 +15187,87 @@
             "published-time": "2026-05-26T13:40:34+00:00"
         },
         {
+            "name": "symfony/polyfill-php82",
+            "version": "v1.43.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-php82.git",
+                "reference": "843bbe8b2a7934307b749751eede0f111f5d1cfc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-php82/zipball/843bbe8b2a7934307b749751eede0f111f5d1cfc",
+                "reference": "843bbe8b2a7934307b749751eede0f111f5d1cfc",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php82\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.2+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php82/tree/v1.43.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-09-25T15:50:05+00:00",
+            "published-time": "2026-09-30T10:23:32+00:00"
+        },
+        {
             "name": "symfony/polyfill-php83",
             "version": "v1.44.1",
             "source": {
@@ -16786,16 +16943,16 @@
         },
         {
             "name": "twig/html-extra",
-            "version": "v3.31.1",
+            "version": "v3.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/html-extra.git",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900"
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/e25770102c1447ba769fedb76552864a7c82d900",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900",
+                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/1831727b582e0e12f4bf57dd81a80735c8d887df",
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df",
                 "shasum": ""
             },
             "require": {
@@ -16838,7 +16995,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/twigphp/html-extra/tree/v3.31.1"
+                "source": "https://github.com/twigphp/html-extra/tree/v3.32.0"
             },
             "funding": [
                 {
@@ -16850,8 +17007,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T11:48:58+00:00",
-            "published-time": "2026-11-24T12:48:56+00:00"
+            "time": "2026-12-06T22:05:29+00:00",
+            "published-time": "2026-12-19T18:44:05+00:00"
         },
         {
             "name": "twig/twig",
@@ -18292,16 +18449,16 @@
         },
         {
             "name": "google/protobuf",
-            "version": "v5.37.0",
+            "version": "v5.37.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/protocolbuffers/protobuf-php.git",
-                "reference": "c90b1e95d97591073661bdd7f0562fdc255a7ceb"
+                "reference": "6f62922d4227b0f6628e803c6c92fa852a46f0d9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/protocolbuffers/protobuf-php/zipball/c90b1e95d97591073661bdd7f0562fdc255a7ceb",
-                "reference": "c90b1e95d97591073661bdd7f0562fdc255a7ceb",
+                "url": "https://api.github.com/repos/protocolbuffers/protobuf-php/zipball/6f62922d4227b0f6628e803c6c92fa852a46f0d9",
+                "reference": "6f62922d4227b0f6628e803c6c92fa852a46f0d9",
                 "shasum": ""
             },
             "require": {
@@ -18330,10 +18487,10 @@
                 "proto"
             ],
             "support": {
-                "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.37.0"
+                "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.37.1"
             },
-            "time": "2026-12-09T15:19:27+00:00",
-            "published-time": "2026-12-09T15:19:35+00:00"
+            "time": "2026-12-18T18:07:40+00:00",
+            "published-time": "2026-12-18T18:07:48+00:00"
         },
         {
             "name": "jangregor/phpstan-prophecy",
@@ -22001,76 +22158,6 @@
             "published-time": "2026-12-16T08:31:05+00:00"
         },
         {
-            "name": "symfony/css-selector",
-            "version": "v7.4.26",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/css-selector.git",
-                "reference": "f96c0c3d1624d7217a837b8b1abf5d830f387c15"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/css-selector/zipball/f96c0c3d1624d7217a837b8b1abf5d830f387c15",
-                "reference": "f96c0c3d1624d7217a837b8b1abf5d830f387c15",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.2"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Symfony\\Component\\CssSelector\\": ""
-                },
-                "exclude-from-classmap": [
-                    "/Tests/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Fabien Potencier",
-                    "email": "fabien@symfony.com"
-                },
-                {
-                    "name": "Jean-François Simon",
-                    "email": "jeanfrancois.simon@sensiolabs.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Converts CSS selectors to XPath expressions",
-            "homepage": "https://symfony.com",
-            "support": {
-                "source": "https://github.com/symfony/css-selector/tree/v7.4.26"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-12-10T09:34:25+00:00",
-            "published-time": "2026-12-10T12:09:44+00:00"
-        },
-        {
             "name": "symfony/dom-crawler",
             "version": "v7.4.27",
             "source": {
@@ -22414,16 +22501,16 @@
         },
         {
             "name": "vincentlanglet/twig-cs-fixer",
-            "version": "4.2.0",
+            "version": "4.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/VincentLanglet/Twig-CS-Fixer.git",
-                "reference": "d214d84f48cb40122b0bac1bdd723e2afb8adbdd"
+                "reference": "4dabc5b62d572b774aa11f847befd23dcc273465"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/VincentLanglet/Twig-CS-Fixer/zipball/d214d84f48cb40122b0bac1bdd723e2afb8adbdd",
-                "reference": "d214d84f48cb40122b0bac1bdd723e2afb8adbdd",
+                "url": "https://api.github.com/repos/VincentLanglet/Twig-CS-Fixer/zipball/4dabc5b62d572b774aa11f847befd23dcc273465",
+                "reference": "4dabc5b62d572b774aa11f847befd23dcc273465",
                 "shasum": ""
             },
             "require": {
@@ -22479,7 +22566,7 @@
             "homepage": "https://github.com/VincentLanglet/Twig-CS-Fixer",
             "support": {
                 "issues": "https://github.com/VincentLanglet/Twig-CS-Fixer/issues",
-                "source": "https://github.com/VincentLanglet/Twig-CS-Fixer/tree/4.2.0"
+                "source": "https://github.com/VincentLanglet/Twig-CS-Fixer/tree/4.2.1"
             },
             "funding": [
                 {
@@ -22487,8 +22574,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T08:32:15+00:00",
-            "published-time": "2026-11-26T08:32:50+00:00"
+            "time": "2026-12-19T17:13:36+00:00",
+            "published-time": "2026-12-19T17:14:12+00:00"
         },
         {
             "name": "webflo/drupal-finder",
