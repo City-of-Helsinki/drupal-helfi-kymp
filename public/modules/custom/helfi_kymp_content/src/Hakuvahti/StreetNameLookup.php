@@ -78,7 +78,6 @@ class StreetNameLookup {
     }
     catch (SearchApiException $e) {
       Error::logException($this->logger, $e);
-      // The search backend did not answer.
       throw new HakuvahtiUnavailableException('Street names could not be checked.', previous: $e);
     }
     catch (PluginException $e) {
