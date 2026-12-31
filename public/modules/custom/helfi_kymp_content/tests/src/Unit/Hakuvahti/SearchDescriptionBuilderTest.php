@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Drupal\Tests\helfi_kymp_content\Unit\Hakuvahti;
 
+use Drupal\helfi_hakuvahti\HakuvahtiUnavailableException;
 use Drupal\helfi_kymp_content\Hakuvahti\SearchDescriptionBuilder;
 use Drupal\helfi_kymp_content\Hakuvahti\StreetNameLookup;
 use Drupal\helfi_kymp_content\VehicleRemovalFilterValues;
@@ -231,7 +232,7 @@ final class SearchDescriptionBuilderTest extends UnitTestCase {
    * Tests that zones that cannot be checked fail the build.
    */
   public function testZonesUnavailable(): void {
-    $this->expectException(\InvalidArgumentException::class);
+    $this->expectException(HakuvahtiUnavailableException::class);
     $this->createBuilder(knownZones: NULL)->build(self::query([['terms' => ['parking_zone_names' => ['Kamppi']]]]));
   }
 

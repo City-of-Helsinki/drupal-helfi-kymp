@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Drupal\helfi_kymp_content\Hakuvahti;
 
+use Drupal\helfi_hakuvahti\HakuvahtiUnavailableException;
 use Drupal\helfi_kymp_content\VehicleRemovalFilterValues;
 
 /**
@@ -41,7 +42,7 @@ class SearchDescriptionBuilder {
     $zones = [];
     if ($terms['parking_zone_names']) {
       $knownZones = $this->filterValues->getParkingZoneNames()
-        ?? throw new \InvalidArgumentException('Parking zones could not be checked.');
+        ?? throw new HakuvahtiUnavailableException('Parking zones could not be checked.');
       $zones = array_intersect($terms['parking_zone_names'], $knownZones);
     }
 

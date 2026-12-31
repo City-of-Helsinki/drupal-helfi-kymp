@@ -11,6 +11,7 @@ use Drupal\helfi_hakuvahti\Event\SubscriptionAlterEvent;
 use Drupal\helfi_hakuvahti\Hakuvahti;
 use Drupal\helfi_hakuvahti\HakuvahtiInterface;
 use Drupal\helfi_hakuvahti\HakuvahtiRequest;
+use Drupal\helfi_hakuvahti\HakuvahtiUnavailableException;
 use Drupal\helfi_kymp_content\EventSubscriber\HakuvahtiSubscriptionSubscriber;
 use Drupal\helfi_kymp_content\VehicleRemovalFilterValues;
 use Drupal\KernelTests\KernelTestBase;
@@ -218,8 +219,25 @@ class HakuvahtiSubscriptionSubscriberTest extends KernelTestBase {
   public function testParkingZonesUnavailable(): void {
     $this->filterValues->method('getParkingZoneNames')->willReturn(NULL);
 
-    $this->expectException(\InvalidArgumentException::class);
+    $this->expectException(HakuvahtiUnavailableException::class);
     $this->alter(self::elasticQuery(['parking_zone_names' => ['Kamppi']]));
+  }
+
+  /**
+   * Tests the subscribe responses when the filters cannot be checked.
+   */
+  public function testSubscribeFailures(): void {
+    $this->filterValues->method('getParkingZoneNames')->willReturn(NULL);
+
+    $response = $this->subscribe(self::elasticQuery(['parking_zone_names' => ['Kamppi']]));
+    $this->assertEquals(503, $response->getStatusCode());
+
+    Index::load('paikkatieto_street_names')?->disable()->save();
+
+    $response = $this->subscribe(self::elasticQuery(['street_names' => ['Mannerheimintie']]));
+    $this->assertEquals(400, $response->getStatusCode());
+
+    $this->assertCount(0, $this->history);
   }
 
   /**

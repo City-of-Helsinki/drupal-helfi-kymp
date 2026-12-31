@@ -7,6 +7,7 @@ namespace Drupal\Tests\helfi_kymp_content\Unit\Hakuvahti;
 use Drupal\Component\Plugin\Exception\PluginNotFoundException;
 use Drupal\Core\Entity\EntityStorageInterface;
 use Drupal\Core\Entity\EntityTypeManagerInterface;
+use Drupal\helfi_hakuvahti\HakuvahtiUnavailableException;
 use Drupal\helfi_kymp_content\Hakuvahti\StreetNameLookup;
 use Drupal\search_api\IndexInterface;
 use Drupal\search_api\Query\QueryInterface;
@@ -25,7 +26,7 @@ use Psr\Log\LoggerInterface;
 final class StreetNameLookupTest extends UnitTestCase {
 
   /**
-   * Tests that a failed search is logged and fails the lookup.
+   * Tests that a failed search is logged and reported as unavailable.
    */
   public function testSearchFails(): void {
     $query = $this->createMock(QueryInterface::class);
@@ -50,7 +51,7 @@ final class StreetNameLookupTest extends UnitTestCase {
 
     $lookup = new StreetNameLookup($entityTypeManager, $logger);
 
-    $this->expectException(\InvalidArgumentException::class);
+    $this->expectException(HakuvahtiUnavailableException::class);
     $lookup->filterKnown(['Mannerheimintie']);
   }
 
