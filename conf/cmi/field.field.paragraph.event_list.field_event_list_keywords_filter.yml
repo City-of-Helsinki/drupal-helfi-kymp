@@ -6,13 +6,13 @@ dependencies:
     - field.storage.paragraph.field_event_list_keywords_filter
     - paragraphs.paragraphs_type.event_list
 _core:
-  default_config_hash: Y5t4gnmBlYN9oyVER4dI2JET06BCIiOs8M5QgO4RjmI
+  default_config_hash: B6bT7UatAl9BdEHHxehec3a3jJeiIPipL26sqGqXXgU
 id: paragraph.event_list.field_event_list_keywords_filter
 field_name: field_event_list_keywords_filter
 entity_type: paragraph
 bundle: event_list
 label: Topics
-description: 'Select options for "Topics" filter. The filter is hidden if no keywords are selected.'
+description: 'Select options for "Topics" filter. The filter is hidden if no keywords are selected. You can reorder keywords by dragging.'
 required: false
 translatable: false
 default_value: {  }

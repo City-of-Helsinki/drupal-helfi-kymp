@@ -4,15 +4,15 @@ status: true
 dependencies:
   module:
     - node
-    - text
+    - text_with_summary
 _core:
-  default_config_hash: tRGyJXzgAEOtDchOTV6m6HMCN97PKbnkXZsSScq0Me4
+  default_config_hash: 0Yb__Bko9TeJzrG6duIwPV2fmrLamlgMVO4hLgk9lfs
 id: node.body
 field_name: body
 entity_type: node
 type: text_with_summary
 settings: {  }
-module: text
+module: text_with_summary
 locked: false
 cardinality: 1
 translatable: true

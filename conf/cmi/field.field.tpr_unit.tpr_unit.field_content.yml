@@ -9,6 +9,7 @@ dependencies:
     - paragraphs.paragraphs_type.columns
     - paragraphs.paragraphs_type.contact_card_listing
     - paragraphs.paragraphs_type.content_cards
+    - paragraphs.paragraphs_type.event_list
     - paragraphs.paragraphs_type.from_library
     - paragraphs.paragraphs_type.image
     - paragraphs.paragraphs_type.image_gallery
@@ -45,6 +46,7 @@ settings:
       columns: columns
       contact_card_listing: contact_card_listing
       image_gallery: image_gallery
+      event_list: event_list
     negate: 0
     target_bundles_drag_drop:
       accordion:
@@ -61,6 +63,9 @@ settings:
         enabled: true
       content_cards:
         weight: 5
+        enabled: true
+      event_list:
+        weight: 11
         enabled: true
       from_library:
         weight: 6

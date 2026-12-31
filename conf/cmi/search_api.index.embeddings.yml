@@ -17,6 +17,14 @@ name: 'Vector embeddings'
 description: ''
 read_only: false
 field_settings:
+  changed:
+    label: Changed
+    datasource_id: 'entity:node'
+    property_path: changed
+    type: date
+    dependencies:
+      module:
+        - node
   embeddings_text_embedding_3_large:
     label: 'Embeddings (text-embedding-3-large)'
     property_path: embeddings_text_embedding_3_large
